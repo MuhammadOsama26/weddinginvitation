@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Osama &amp; Sofiya · 20 March 2027</title>
+  <meta name="description" content="Together with their families, Osama &amp; Sofiya. 20 March 2027, Kuala Lumpur.">
+  <meta name="theme-color" content="#10493a">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/emerald/seal.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script>
+    // theme from config.js; add ?theme=silver to the address to preview the other one
+    document.documentElement.dataset.theme =
+      (new URLSearchParams(location.search).get('theme') || window.WEDDING.theme) === 'silver' ? 'silver' : 'emerald';
+  </script>
+  <noscript><style>#intro{display:none}.line,.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="locked">
+
+  <!-- 1 + 2: envelope, ribbon and rising card -->
+  <div id="intro">
+    <div class="stage">
+      <div class="liner"></div>
+
+      <div class="rising" aria-hidden="true">
+        <img class="rising-card" src="assets/img/emerald/card.jpg" alt="">
+        <div class="ribbon">
+          <img class="band band-l" src="assets/img/emerald/band.png" alt="">
+          <img class="band band-r" src="assets/img/emerald/band.png" alt="">
+          <img class="tail tail-l" src="assets/img/emerald/tail-l.png" alt="">
+          <img class="tail tail-r" src="assets/img/emerald/tail-r.png" alt="">
+          <img class="loop loop-l" src="assets/img/emerald/loop-l.png" alt="">
+          <img class="loop loop-r" src="assets/img/emerald/loop-r.png" alt="">
+          <img class="knot" src="assets/img/emerald/knot.png" alt="">
+        </div>
+      </div>
+
+      <div class="pocket" aria-hidden="true">
+        <div class="fold fold-l"><i></i></div>
+        <div class="fold fold-r"><i></i></div>
+        <div class="fold fold-b"><i></i></div>
+      </div>
+
+      <div class="flap">
+        <div class="face front" aria-hidden="true"><i></i></div>
+        <div class="face back" aria-hidden="true"><i></i></div>
+        <button class="seal" type="button" aria-label="Open the invitation">
+          <img src="assets/img/emerald/seal.png" alt="">
+        </button>
+      </div>
+
+      <p class="hint" aria-hidden="true">Tap the seal to open</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- 3: invitation -->
+    <section class="card" aria-label="Wedding invitation">
+      <div class="words">
+        <p class="line families">Together with<br>their families</p>
+        <h1 class="names">
+          <span class="line">Osama</span>
+          <span class="line amp">&amp;</span>
+          <span class="line">Sofiya</span>
+        </h1>
+        <p class="line date"><time datetime="2027-03-20">20 March 2027</time></p>
+        <p class="line place">Kuala Lumpur, Malaysia</p>
+      </div>
+    </section>
+
+    <!-- Invitation message -->
+    <section class="letter" aria-labelledby="letter-title">
+      <p class="eyebrow reveal">Invitation</p>
+      <h2 class="reveal" id="letter-title">Wedding Ceremony</h2>
+      <p class="greeting reveal">Peace be upon you and may Allah’s mercy and blessings be upon you.</p>
+      <i class="rule reveal" aria-hidden="true"></i>
+      <p class="host reveal"><strong>Nor Asiah binti Abdullah</strong>
+        <span>(wife of the late Haji Saidi bin Saari)</span>
+        <b>&amp; Family</b></p>
+      <p class="reveal">With heartfelt gratitude, we cordially invite</p>
+      <p class="guest reveal" id="guest">Dato’ / Datin / Sir / Madam / Mr. / Ms.</p>
+      <p class="reveal">to the wedding ceremony of our beloved child.</p>
+      <p class="couple script reveal">
+        <span>Noordini Sofiya Binti Saidi</span>
+        <em>&amp;</em>
+        <span>Muhammad Osama Arshad</span>
+      </p>
+    </section>
+
+    <!-- Quran verses -->
+    <section class="verses" aria-label="Quranic verses about marriage">
+      <h2 class="reveal">Verses from the Quran</h2>
+      <div class="slides reveal" id="slides"></div>
+      <div class="dots reveal" id="dots"></div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="story" aria-labelledby="story-title">
+      <h2 class="reveal" id="story-title">Our Story</h2>
+      <p class="lead reveal">Two cities. Two lives.<br>And one story we never saw coming.</p>
+      <p class="reveal">Before the vows and the celebrations, there were quiet moments that changed everything, and two hearts slowly finding their way home to each other.</p>
+      <p class="reveal">This is the part of us we hold closest. Press play, and come and feel it with us.</p>
+      <div class="video reveal" id="video"></div>
+      <p class="reveal"><br>Written by Osama for Sofiya</p>
+    </section>
+
+    <!-- 4: countdown -->
+    <section class="countdown">
+      <h2 class="reveal">Countdown</h2>
+      <div class="plaque reveal">
+        <div class="units" aria-hidden="true">
+          <div><span class="num" data-unit="d">0</span><small>days</small></div>
+          <div><span class="num" data-unit="h">00</span><small>hours</small></div>
+          <div><span class="num" data-unit="m">00</span><small>minutes</small></div>
+          <div><span class="num" data-unit="s">00</span><small>seconds</small></div>
+        </div>
+        <p class="sr-only" id="summary"></p>
+      </div>
+      <p class="script reveal" id="tagline">until we celebrate</p>
+    </section>
+
+    <!-- 5: location -->
+    <section class="location">
+      <h2 class="reveal">Location</h2>
+      <p class="script reveal" id="venue-name">Venue to be announced</p>
+      <p class="caps reveal">Kuala Lumpur, Malaysia</p>
+      <p class="reveal" id="venue-address" hidden></p>
+      <img class="venue reveal" src="assets/img/emerald/venue.svg" alt="Illustration of a domed garden pavilion framed by palm trees">
+      <a class="btn reveal" id="directions" aria-disabled="true">Directions coming soon</a>
+      <p class="signoff script reveal">Osama &amp; Sofiya</p>
+    </section>
+  </main>
+
+  <audio id="song" loop preload="auto"></audio>
+  <button id="mute" type="button" hidden aria-label="Pause music" aria-pressed="false">&#9834;</button>
+
+  <script src="verses.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
